@@ -12,7 +12,7 @@ Projeto desenvolvido para o desafio da **DIO** com **Lovable** (desenvolvimento 
 
 📍 **Endereço:** Rua Mário César da Costa, 2465
 
-📱 **WhatsApp da barbearia:** +55 48 98436-5051
+📱 **WhatsApp da barbearia:** *********
 
 ---
 
